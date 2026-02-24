@@ -68,9 +68,5 @@ interface fastEthernet0/24
  switchport trunk allowed vlan 10,20
 exit
 
-! Verify
-show vlan brief
-show interfaces trunk
-
 created VLAN 10 & 20, assigned access ports, and configured a trunk for inter-switch connectivity
   
